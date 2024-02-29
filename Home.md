@@ -19,7 +19,27 @@ Welcome to the TwitchBot wiki!
 
    * Set Port for 3000 or 8080 `PORT = 3000`
    * Set up MongoDb URI can be Atlas or Compass, here is sample youtube [MongoDB setup](https://www.youtube.com/watch?v=iA51dgWq4Ok) .
-   * Enter your twitch username, passowrd and channel name.
+        * [MongoDb Creating Database Documentation](https://www.mongodb.com/docs/atlas/getting-started/)
+       1. Sign Up if you don't have an account or Sign In already have an accound, sign up or sign in using github or google account.
+       2. Signing Up new user it ask few question, answer those like below mentioned image or answer them according your requirements.
+          
+![Screenshot (330)](https://github.com/loki4514/TwitchBot/assets/80893814/58dc4959-6845-469e-b929-fcef30a218bc)
+
+       3. It takes to you Deploy your database page.
+          Selection free tier "M0 Free" tage.
+          Cloud Provider can select any three or just leave it to default. 
+          Select you nearest region.
+          Give a name to cluster.
+
+        4. Creating a Collection
+
+           Under "Security" --> Quick Start. Enter you username and password, and then press "Create User". 
+           Scroll Down to add IP Address, for time being add your current IP Address and click "Finish and Close" Button.
+           Click on Connect --> "Compass"/"MongoDb for Vs code" --> "Copy the connection string, then open MongoDB Compass" under this section you will               
+           find a Mongo Db cluster Address and paste it .env-example file.
+
+   * Enter your twitch username, password and channel name.
+
 
 ### Downloading Packages and Running Server
    * Install client packages `cd src/client` -> `npm install`
