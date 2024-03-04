@@ -45,6 +45,7 @@ Welcome to the TwitchBot wiki!
         Download MongoDB GUI from [Mongdb GUI](https://www.mongodb.com/try/download/compass) select type of a OS you have and then click on Download.
         Sample Video for Windows Os [Windows](https://youtu.be/OiMOQr457Qs?si=xpJ4U01ZZk1eOgLa).
         Sample Video for Mac OS [Mac](https://www.youtube.com/watch?v=8gUQL2zlpvI) . 
+        Sample video for Ubuntu [Linux](https://www.youtube.com/watch?v=HSIh8UswVVY).
         Note : For windows have to set path for MongoDb GUI to run it from terminal/cmd, to verify has proper path enter `mongo --version` or `mongod --version` .
         After installation takes to 'New Connection' portal inside URI field as default uri is mentioned, can change or leave it to default --> Click Connect 
         Create New Database 'Database (+)' (to create new database) --> Mention DataBase name and collection name. 
